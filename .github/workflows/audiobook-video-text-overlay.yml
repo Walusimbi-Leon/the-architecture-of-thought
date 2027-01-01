@@ -43,7 +43,8 @@ jobs:
       - name: Install Dependencies, FFmpeg, Fonts & Subtitle Tools
         run: |
           python3 -m pip install --upgrade pip
-          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" pillow
+          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" "av<19" pillow
+          python3 -c 'import av, io, wave, numpy as np; from faster_whisper.audio import decode_audio; b = io.BytesIO(); w = wave.open(b, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000); w.writeframes(np.zeros(1600, dtype=np.int16).tobytes()); w.close(); b.seek(0); decode_audio(b, sampling_rate=16000); print("PyAV", av.__version__, "+ faster-whisper decode_audio check OK")'
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
 
@@ -180,7 +181,8 @@ jobs:
       - name: Install Dependencies, FFmpeg, Fonts & Subtitle Tools
         run: |
           python3 -m pip install --upgrade pip
-          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" pillow
+          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" "av<19" pillow
+          python3 -c 'import av, io, wave, numpy as np; from faster_whisper.audio import decode_audio; b = io.BytesIO(); w = wave.open(b, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000); w.writeframes(np.zeros(1600, dtype=np.int16).tobytes()); w.close(); b.seek(0); decode_audio(b, sampling_rate=16000); print("PyAV", av.__version__, "+ faster-whisper decode_audio check OK")'
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
 
@@ -317,7 +319,8 @@ jobs:
       - name: Install Dependencies, FFmpeg, Fonts & Subtitle Tools
         run: |
           python3 -m pip install --upgrade pip
-          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" pillow
+          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" "av<19" pillow
+          python3 -c 'import av, io, wave, numpy as np; from faster_whisper.audio import decode_audio; b = io.BytesIO(); w = wave.open(b, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000); w.writeframes(np.zeros(1600, dtype=np.int16).tobytes()); w.close(); b.seek(0); decode_audio(b, sampling_rate=16000); print("PyAV", av.__version__, "+ faster-whisper decode_audio check OK")'
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
 
@@ -454,7 +457,8 @@ jobs:
       - name: Install Dependencies, FFmpeg, Fonts & Subtitle Tools
         run: |
           python3 -m pip install --upgrade pip
-          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" pillow
+          pip install --quiet "kokoro==0.9.4" "torch==2.15.0" "numpy<2" scipy soundfile "faster-whisper>=1.0.3" "av<19" pillow
+          python3 -c 'import av, io, wave, numpy as np; from faster_whisper.audio import decode_audio; b = io.BytesIO(); w = wave.open(b, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000); w.writeframes(np.zeros(1600, dtype=np.int16).tobytes()); w.close(); b.seek(0); decode_audio(b, sampling_rate=16000); print("PyAV", av.__version__, "+ faster-whisper decode_audio check OK")'
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
 
