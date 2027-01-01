@@ -33,7 +33,7 @@
 
 **The Architecture of Thought** is a full-length, expanded philosophical inquiry written by **Walusimbi Leon** under the **SGSS Literary Collection**. Built for readers who want to think clearly about thinking itself — spanning knowledge, wisdom, silence, active reasoning, dialogue, attention, language, emotion, solitude, character, justice, grief, time, technology, and civic stewardship — this edition brings together the complete book manuscript, high-resolution marketing and audiobook artwork, YouTube upload metadata, and an automated four-part **Kokoro TTS** (`af_heart`, speed `0.85`, `128k`) audiobook video workflow.
 
-It is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** — free to read, copy, and redistribute with credit to the author and without modification.
+It is licensed under [**Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)**](LICENSE) — free to read, copy, and redistribute with credit to the author and without modification.
 
 > **Independent Work & Non-Affiliation Notice:** This is an independent philosophical work based on publicly available sources and scholarship. It is not affiliated with, sponsored by, authorized, or endorsed by any philosopher, estate, publisher, university, company, or organization mentioned in it.
 
