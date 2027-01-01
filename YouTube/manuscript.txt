@@ -2,6 +2,191 @@ THE ARCHITECTURE OF THOUGHT
 A Philosophical Inquiry
 By Walusimbi Leon (SGSS)
 
+
+======================================================================
+COPYRIGHT PAGE
+======================================================================
+
+The Architecture of Thought
+A Philosophical Inquiry
+
+By
+Walusimbi Leon
+
+Expanded Edition
+
+Copyright © 2026 Walusimbi Leon
+
+This work is licensed under the Creative Commons Attribution-NoDerivatives
+4.0 International License (CC BY-ND 4.0). You are free to copy and
+redistribute the material in any medium or format, for any purpose,
+including commercially, provided you give appropriate credit to the
+author, provide a link to the license, and do not distribute modified
+versions. To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nd/4.0/
+
+Published by Walusimbi Leon
+
+INDEPENDENT WORK & NON-AFFILIATION NOTICE
+This is an independent philosophical work by Walusimbi Leon. It is not
+authorized, sponsored, affiliated with, or endorsed by any philosopher,
+estate, publisher, university, company, or organization mentioned in it.
+Historical references and philosophical discussions are based on
+publicly available sources and scholarship.
+
+TRADEMARKS
+All names and marks mentioned are the property of their respective
+owners and are used for identification only.
+
+THIRD-PARTY MATERIAL
+This license applies only to the author's original text. Quotations,
+images, and other third-party material remain under their own
+copyrights and terms.
+
+Author page: amazon.com/author/walusimbileon
+
+
+======================================================================
+TABLE OF CONTENTS
+======================================================================
+
+Front Matter
+  Copyright Page
+  Table of Contents
+  A Note on How This Book Was Written
+  Preface
+
+Part One: Philosophical Knowledge
+    - Chapter 1: What We Think We Know
+    - Chapter 2: The Limits of Knowing
+    - Chapter 3: Knowledge as Architecture
+    - Historical Portrait: Hypatia of Alexandria
+    - Historical Portrait: Al-Ghazali
+    - Interlude: On Reading Slowly
+    - Dialogue I: On Certainty
+    - Field Studio I: Surveying Your Foundations
+
+Part Two: Philosophical Wisdom
+    - Chapter 4: The Nature of Wisdom
+    - Chapter 5: The Paradox of Wisdom
+    - Chapter 6: Wisdom in Practice
+    - Chapter 7: The Architecture of Silence
+    - Historical Portrait: Wang Yangming
+    - Interlude: On False Dichotomies
+    - Dialogue II: On Wisdom and Force
+    - Field Studio II: Practicing Wisdom and Silence
+
+Part Three: Philosophical Thinking
+    - Chapter 8: The Art of Thinking
+    - Chapter 9: Thinking Against Yourself
+    - Chapter 10: Thinking in Dialogue
+    - Chapter 11: The Rooms of Uncertainty
+    - Chapter 12: The Architecture of Habit and Craft
+    - Interlude: On Mistakes and Honest Calibration
+    - Interlude: On Simplicity Versus Reductionism
+    - Field Studio III: Sharpening Active Thought
+
+Part Four: The Mind in the World
+    - Chapter 13: The Weight of Attention
+    - Chapter 14: The First Stone
+    - Chapter 15: The Name Is Not the Thing
+    - Chapter 16: The House of I
+    - Historical Portrait: Baruch Spinoza
+    - Historical Portrait: Kwasi Wiredu
+    - Dialogue III: On the Divided Self
+    - Field Studio IV: Reclaiming Attention and Language
+
+Part Five: Philosophical Living
+    - Chapter 17: The Examined Life and Its Discontents
+    - Chapter 18: The Geometry of Emotion
+    - Chapter 19: The Discipline of Solitude
+    - Chapter 20: The Ethics of Beauty and Wonder
+    - Interlude: On Money and Enough
+    - Interlude: On Rest and Sabbath Architecture
+    - Interlude: On Humor as Humility
+    - Field Studio V: Tending Emotion, Solitude, and Craft
+
+Part Six: The Architecture of Character
+    - Chapter 21: The Foundation of Character
+    - Chapter 22: The Ethics of Attention and Promise
+    - Chapter 23: Justice Beyond the Mirror
+    - Chapter 24: Freedom, Necessity, and Moral Luck
+    - Historical Portrait: Simone Weil
+    - Interlude: On Truth and Courage
+    - Interlude: On Power and Restraint
+    - Interlude: On Forgiveness Without Amnesia
+    - Interlude: On Friendship as Joint Inquiry
+    - Field Studio VI: Auditing Character and Justice
+
+Part Seven: Time, Mortality, and Meaning
+    - Chapter 25: The Weight of Time
+    - Chapter 26: The Architecture of Grief and Renewal
+    - Chapter 27: The House Across Generations
+    - Interlude: On Listening to Elders and Children
+    - Interlude: On Travel and Seeing Home Clearly
+    - Interlude: On Doubt, Trust, and Faith
+    - Field Studio VII: Living Beside Time and Loss
+
+Part Eight: Building in the Modern City
+    - Chapter 28: Minds Inside the Machine
+    - Chapter 29: The Civic Mind
+    - Chapter 30: The Unfinished Mind
+    - Dialogue IV: On Justice and the City
+    - Interlude: On Technology and Human Presence
+    - Interlude: On Hope Without Illusion
+    - Interlude: On Leaving a Clean Room
+    - Field Studio VIII: Building in the Modern City
+
+The Notebook on the Porch
+    - I. On Ambition and Altitude
+    - II. On Patience as Structural Strength
+    - III. On Envy and Borrowed Blueprints
+    - IV. On Gratitude Without Blindness
+    - V. On Receiving Criticism Cleanly
+    - VI. On Integrity When Rooms Darken
+    - VII. On Memory as Tended Garden
+    - VIII. On Kindness With Backbone
+    - IX. On Lifelong Apprenticeship
+    - X. On Returning to the Open Courtyard
+    - XI. On Curiosity Against Contempt
+    - XII. On Keeping Your Own Measure
+
+Epilogue: An Open Door
+
+Glossary of Core Architectural Terms
+
+Back Matter
+  Bibliography and Further Reading
+  About This Book
+  About the Author
+  Also by the Author
+  Call to Action — Thank You for Reading
+
+
+======================================================================
+PREFACE — A NOTE ON HOW THIS BOOK WAS WRITTEN
+======================================================================
+
+This book was written with the help of artificial intelligence. I used
+AI tools throughout the process, for brainstorming ideas, outlining
+sections, drafting passages, and polishing the language, working
+alongside them the way a writer might work with an editor or a writing
+partner.
+
+The ideas, direction, and final decisions in these pages are mine. I
+chose what the book would be about, shaped its structure, and reviewed,
+rewrote, and approved every chapter before it reached you. Where the AI
+offered something that didn't fit, I changed it or left it out.
+
+I'm sharing this because I believe readers deserve to know how the
+books they read are made. AI is becoming part of how many creative
+works are produced, and I'd rather be open about it than leave you
+guessing. I hope what you find here is worth your time, however it
+came to be written.
+
+— Walusimbi Leon
+
+
 ========================================
 PREFACE
 ========================================
@@ -1627,6 +1812,111 @@ Ubuntu - An African ethical philosophy emphasizing relational personhood: a huma
 
 Veil of Ignorance - John Rawls's thought experiment asking citizens to design fair social rules without knowing which position of wealth, ability, or status they will occupy inside that society.
 
+
+======================================================================
+BIBLIOGRAPHY AND FURTHER READING
+======================================================================
+
+The following classical and modern works inform, converse with, or are
+referenced across the chapters, portraits, and interludes of The
+Architecture of Thought.
+
+Classical & Ancient Philosophy
+- Aristotle. Nicomachean Ethics. Translated by Terence Irwin. Hackett,
+  1999.
+- Confucius. The Analects. Translated by D. C. Lau. Penguin Classics,
+  1979.
+- Epictetus. Discourses and Selected Writings. Translated by Robert
+  Dobbin. Penguin Classics, 2008.
+- Laozi. Dao De Jing (Tao Te Ching). Translated by Stephen Mitchell /
+  D. C. Lau. Penguin Classics, 1963.
+- Marcus Aurelius. Meditations. Translated by Gregory Hays. Modern
+  Library, 2002.
+- Plato. The Republic and Apology (Five Dialogues). Translated by
+  G. M. A. Grube. Hackett, 2002.
+- Seneca. Letters from a Stoic (Epistulae Morales). Translated by
+  Robin Campbell. Penguin Classics, 1969.
+- Sextus Empiricus. Outlines of Scepticism. Edited by Julia Annas and
+  Jonathan Barnes. Cambridge University Press, 2000.
+- Zhuangzi. Zhuangzi: Basic Writings. Translated by Burton Watson.
+  Columbia University Press, 2003.
+
+Medieval & Early Modern Philosophy
+- Al-Ghazali, Abu Hamid. Deliverance from Error (Al-Munqidh min
+  al-Dalal). Translated by W. Montgomery Watt. Oneworld, 1994.
+- Bacon, Francis. The Essays. Edited by John Pitcher. Penguin Classics,
+  1985.
+- Descartes, Rene. Meditations on First Philosophy. Translated by John
+  Cottingham. Cambridge University Press, 1996.
+- Hume, David. An Enquiry Concerning Human Understanding and A Treatise
+  of Human Nature. Oxford University Press.
+- Ibn al-Haytham. Book of Optics (Kitab al-Manazir). Translated by
+  A. I. Sabra. Warburg Institute, 1989.
+- Kant, Immanuel. Critique of Pure Reason. Translated by Paul Guyer and
+  Allen W. Wood. Cambridge University Press, 1998.
+- Montaigne, Michel de. The Complete Essays. Translated by M. A.
+  Screech. Penguin Classics, 1991.
+- Pascal, Blaise. Pensees. Translated by A. J. Krailsheimer. Penguin
+  Classics, 1995.
+- Spinoza, Baruch. Ethics. Translated by Edwin Curley. Penguin
+  Classics, 1996.
+- Wang Yangming. Instructions for Practical Living and Other
+  Neo-Confucian Writings. Translated by Wing-tsit Chan. Columbia
+  University Press, 1963.
+
+Modern & Contemporary Philosophy, Ethics, and Inquiry
+- Arendt, Hannah. The Life of the Mind and The Human Condition.
+  University of Chicago Press, 1978 / 1958.
+- Bohm, David. On Dialogue. Routledge, 1996.
+- Borgmann, Albert. Technology and the Character of Contemporary Life.
+  University of Chicago Press, 1984.
+- Buber, Martin. I and Thou. Translated by Walter Kaufmann. Touchstone,
+  1970.
+- Damasio, Antonio. Descartes' Error: Emotion, Reason, and the Human
+  Brain. Penguin, 1994.
+- Frankl, Viktor E. Man's Search for Meaning. Beacon Press, 2006.
+- Havel, Vaclav. The Power of the Powerless and Disturbing the Peace.
+  Vintage, 1991.
+- James, William. The Principles of Psychology (1890) and Pragmatism
+  (1907).
+- Kahneman, Daniel. Thinking, Fast and Slow. Farrar, Straus and
+  Giroux, 2011.
+- Kierkegaard, Soren. Journals and Papers. Indiana University Press.
+- Korzybski, Alfred. Science and Sanity. Institute of General
+  Semantics, 1933.
+- Levinas, Emmanuel. Totality and Infinity. Duquesne University Press,
+  1969.
+- Lewis, C. S. The Four Loves and Surprised by Joy. Harcourt.
+- Murdoch, Iris. The Sovereignty of Good. Routledge, 1970.
+- Nagel, Thomas. Mortal Questions. Cambridge University Press, 1979.
+- Newport, Cal. Deep Work. Grand Central Publishing, 2016.
+- Nussbaum, Martha C. Upheavals of Thought: The Intelligence of
+  Emotions. Cambridge University Press, 2001.
+- Orwell, George. "Politics and the English Language" (1946).
+- Rawls, John. A Theory of Justice. Harvard University Press, 1971.
+- Ricoeur, Paul. Oneself as Another. University of Chicago Press, 1992.
+- Russell, Bertrand. "The Triumph of Stupidity" (1933) and The Problems
+  of Philosophy.
+- Sennett, Richard. The Craftsman. Yale University Press, 2008.
+- Thoreau, Henry David. Walden (1854).
+- Tillich, Paul. Dynamics of Faith. Harper & Row, 1957.
+- Weil, Simone. Gravity and Grace and Waiting for God. Routledge /
+  Harper.
+- Williams, Bernard. Moral Luck. Cambridge University Press, 1981.
+- Wiredu, Kwasi. Cultural Universals and Particulars: An African
+  Perspective. Indiana University Press, 1996.
+- Wittgenstein, Ludwig. Tractatus Logico-Philosophicus and Philosophical
+  Investigations.
+
+Literary & Historical References
+- Chesterton, G. K. Tremendous Trifles and Orthodoxy.
+- Emerson, Ralph Waldo. "Friendship" (Essays: First Series, 1841).
+- Keats, John. Letter to George and Tom Keats (December 21, 1817),
+  introducing "negative capability."
+- Dzielska, Maria. Hypatia of Alexandria. Harvard University Press,
+  1995.
+
+
 ========================================
 ABOUT THIS BOOK
 ========================================
@@ -1636,4 +1926,69 @@ The Architecture of Thought is a philosophical inquiry into how we know, how we 
 Expanded Edition: Eight Parts, Thirty Chapters, Dialogues, Portraits, Interludes, Field Studios, The Notebook on the Porch, Epilogue, and Glossary.
 
 Author: Walusimbi Leon (SGSS)
-License: CC0 1.0 Universal (Public Domain)
+License: Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+
+
+======================================================================
+ABOUT THE AUTHOR
+======================================================================
+
+Walusimbi Leon is a software developer, self-publishing author, and the
+founder of SGSS. SGSS began as a self-help initiative for spiritual
+growth and has grown into a parent brand for Discord games, web and
+mobile apps, and entertainment media, including books, audiobooks, and
+songs.
+
+Walusimbi builds software that delivers engaging digital experiences to
+people around the world. He has self-published more than 10 books
+across multiple genres, including public domain works available for
+free reading and PDF download alongside his Amazon Kindle releases. He
+has also built and deployed more than 10 open-source web and mobile
+apps and games on GitHub.
+
+Walusimbi Leon
+Author · Developer · Founder, SGSS
+Amazon Author Page: amazon.com/author/walusimbileon
+GitHub: github.com/Walusimbi-Leon
+LinkedIn: linkedin.com/in/walusimbileon
+SGSS on LinkedIn: https://www.linkedin.com/company/sgss-org
+Join the community on Discord: discord.gg/sRdgEJmDwp
+
+
+======================================================================
+ALSO BY THE AUTHOR
+======================================================================
+
+Also by Walusimbi Leon
+
+The Architect's Labyrinth
+https://www.amazon.com/dp/B0HRS67BV8
+
+The Life of Jeffrey Preston Bezos
+https://www.amazon.com/dp/B0HV516HSG
+
+
+======================================================================
+CALL TO ACTION — THANK YOU FOR READING
+======================================================================
+
+Thank You for Reading
+
+If you enjoyed this book, I'd be grateful if you left an honest review
+on Amazon. Even a sentence or two helps other readers find it, and I
+read every one.
+
+Want more? Find all my books on my Amazon Author Page, and follow me
+there to hear when new ones come out:
+https://amazon.com/author/walusimbileon
+
+Join the community. Talk about the book, share your thoughts, and hang
+out with other readers on Discord:
+https://discord.gg/sRdgEJmDwp
+
+Connect with me:
+GitHub: https://github.com/Walusimbi-Leon
+LinkedIn: https://linkedin.com/in/walusimbileon
+Instagram: https://www.instagram.com/walusimbi_leon
+
+— Walusimbi Leon
